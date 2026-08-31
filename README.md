@@ -5,8 +5,15 @@
 * [24.08.2026](#stunde-vom-24082026)
 * [25.08.2026](#stunde-vom-25082026)
 * [31.08.2026](#stunde-vom-31082026)
-
+  
 </details>
+
+<details>
+<summary> <h1>SEPTEMBER</summary> 
+  
+  * [01.09.2026](#stunde-vom-01092026)
+</details>
+
 
 
 # Stunde vom 24.08.2026
@@ -18,4 +25,5 @@ Wir haben weiter nach einer Idee gesucht. Wir haben erst überlegt einen Roboter
 # Stunde vom 31.08.2026
 Wir haben Fiete als Contributor des Blogs hinzugefügt und nach einem Greifarm zum 3D drucken gesucht, der mit unseren vorhergesehenen Motoren zusammenpasst.
 
+# Stunde vom 01.09.2026
 
