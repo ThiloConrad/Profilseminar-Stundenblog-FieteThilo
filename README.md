@@ -23,7 +23,7 @@ Wir haben den Blogpost erstellt und uns mit Markdown befasst. Wir haben erst üb
 Wir haben weiter nach einer Idee gesucht. Wir haben erst überlegt einen Roboter zu bauen, der ein Legoturm baut. Diese Idee haben wir aufgrund der fehlenden Kraft und Präzisionsverhältnisse, unserer zur Verfügung stehenden Mittel, verworfen. Wir haben uns dazu entschieden einen Roboterarm zu bauen, der Becher aufeinander stapeln kann. 
 
 # Stunde vom 31.08.2026
-Wir haben Fiete als Contributor des Blogs hinzugefügt und nach einem Greifarm zum 3D drucken gesucht, der mit unseren vorhergesehenen Motoren zusammenpasst. Viele Roboter verwenden leider andere Motoren, was die Auswahl enorm verringert.
+Wir haben Fiete als Contributor des Blogs hinzugefügt und nach einem Greifarm zum 3D drucken recherchiert, der mit unseren vorhergesehenen Motoren zusammenpasst. Viele Roboter verwenden leider andere Motoren, was die Auswahl enorm verringert. Wir haben noch keinen Roboter gefunden, der uns zufrieden gestellt hat.
 
 # Stunde vom 01.09.2026
 
