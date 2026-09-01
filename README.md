@@ -26,4 +26,8 @@ Wir haben weiter nach einer Idee gesucht. Wir haben erst überlegt einen Roboter
 Wir haben Fiete als Contributor des Blogs hinzugefügt und nach einem Greifarm zum 3D drucken recherchiert, der mit unseren vorhergesehenen Motoren zusammenpasst. Viele Roboter verwenden leider andere Motoren, was die Auswahl enorm verringert. Wir haben noch keinen Roboter gefunden, der uns zufrieden gestellt hat.
 
 # Stunde vom 01.09.2026
+Wir haben weiter nach einem Roboterarm gesucht. Wir haben uns für ein 3D-druckbares, [6-achsiges Roboterarmodel von Emre Kalem](https://makerworld.com/de/models/1134925-robotic-arm-with-servo-arduino#profileId-1135927) entschieden. Für diesen fehlen uns aber noch ein 608er Kugellager, sowie zwei 6203er Kugellager. Den Roboterarm haben wir vor zuhause zu 3d-drucken.
 
+
+1 X 608 Lager
+2 X 6203 Lager
