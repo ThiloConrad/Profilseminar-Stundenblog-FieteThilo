@@ -28,3 +28,7 @@ Wir haben Fiete als Contributor des Blogs hinzugefügt und nach einem Greifarm z
 # Stunde vom 01.09.2026
 Wir haben weiter nach einem Roboterarm gesucht. Wir haben erst nach einem 3 Finger gripper gesucht. Diese Idee haben wir aber verworfen da für unser Ziel, Becher in einer Pyramide aufeinander zu stapeln, ein 2 Finger gripper besser passt. Wir haben uns für ein 3D-druckbares, [6-achsiges Roboterarmodel von Emre Kalem mit einem 2 Finger gripper](https://makerworld.com/de/models/1134925-robotic-arm-with-servo-arduino#profileId-1135927) entschieden. Für diesen fehlen uns aber noch ein 608er Kugellager, sowie zwei 6203er Kugellager. Den Roboterarm haben wir vor zuhause zu 3d-drucken. Wir haben uns überlegt jeweils einen Joystick zu benutzen, um 2 Servos zu steuern. Dafür haben wir uns im Internet zur Steuerung von Servos mit Joysticks informiert.
 
+Foto vom Arm/gripper
+
+# Stunde vom 07.09.2026
+
