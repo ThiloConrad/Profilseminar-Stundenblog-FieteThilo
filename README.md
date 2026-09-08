@@ -12,6 +12,8 @@
 <summary> <h1>SEPTEMBER</summary> 
   
   * [01.09.2026](#stunde-vom-01092026)
+  * [07.09.2026](#stunde-vom-07092026)
+  * [08.09.2026](#stunde-vom-08092026)
 </details>
 
 
@@ -31,4 +33,6 @@ Wir haben weiter nach einem Roboterarm gesucht. Wir haben erst nach einem 3 Fing
 Foto vom Arm/gripper
 
 # Stunde vom 07.09.2026
+Wir haben uns überlegt, wie wir unser Proof of Concept machen. Wir haben uns erst die zur Verfügung stehenden Teile angeguckt und anschließend einen einfachen plan für einen Stromkreis mit einem Mini Servo und einem Joystick gezeichnet. 
 
+# Stunde vom 08.09.2026
