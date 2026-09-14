@@ -37,3 +37,7 @@ Wir haben uns dazu entschieden, Idee mit dem 3D-gedruckten Roboterarm erstmal zu
 
 # Stunde vom 08.09.2026
 Wir haben den gezeichneten Stromkreis aus der letzten Stunde in die Realität umgesetzt und gezeigt, dass man einen Servo mit einem Joystick steuern kann. Dafür haben wir erst die den Arduino, den Servo, den Joystick und das Steckboard als Unterstützung wie in unserer Zeichnung zusammengebaut. Nach anfangs leichten Schwierigkeiten haben wir uns doch recht schnell hinein gefunden und konnten unser Konzept bestätigen. Anschließend haben wir nach einer Möglichkeit gesucht weitere Servos an den Kreis anzuschließen.
+Fotos vom Code und Stromkreis
+
+# Stunde vom 08.09.2026
+Wir haben einen 2. Servo, sowie einen 2. Joystick an den Stromkreis angeschlossen. 
