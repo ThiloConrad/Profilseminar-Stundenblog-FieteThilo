@@ -15,6 +15,7 @@
   * [07.09.2026](#stunde-vom-07092026)
   * [08.09.2026](#stunde-vom-08092026)
   * [14.09.2026](#stunde-vom-14092026)
+  * [21.09.2026](#stunde-vom-21092026)
 </details>
 
 
@@ -44,5 +45,7 @@ Fotos vom Code und Stromkreis
 In dieser Stunde wollten wir das erste Mal versuchen einen zweiten Servo an unseren Stromkreis anzuschließen, zusätzlich haben wir unseren Joystick mit einem doppelten Joystick ausgetauscht. Unser Plan war den gesamten Roboter mit diesen zwei Joystick zu steuern, leider hatte der doppelte Joystick Probleme deren Ursachen wir noch nicht beseitigen konnten, deswegen haben erstmal wieder unseren Joystick vom Anfang angeschlossen.
 Mit unserem zweiten Servo hatten wir leider auch Probleme, da wir zwei Servos mit einem Joystick steuern wollen, indem wir die vier Richtungen, in die sich der Joystick Drehen kann für die links und rechts Rotation der beiden Motoren benutzen. Unser Problem ist gerade also, dass wenn man den Joystick nicht perfekt in eine Richtung drückt, sich die beiden Motoren einfach ein bisschen drehen.
 
-# Stunden vom 15.09.2026
-Wir haben weiter versucht zwei Servos mit einem Joystick zu steuern, zusätzlich wollten wir unsere Servos an dem PCA9685 16-Channel 12-Bit PWM Driver anschließen, um dadurch die Verkabelung zu vereinfachen 
+# Stunde vom 15.09.2026
+Wir haben weiter versucht zwei Servos mit einem Joystick zu steuern, zusätzlich wollten wir unsere Servos an dem PCA9685 16-Channel 12-Bit PWM Driver anschließen, um dadurch die Verkabelung zu vereinfachen. Um den PCA9685 16-Channel 12-Bit PWM Driver zu benutzen müssen wir unseren Code modifizieren, deswegen haben wir uns Beispiele für dazugehörigen Code angeschaut, um den Code zu verstehen und  ggf. Teile die wir brauchen zu übernehmen. Leider hatten wir ein paar Probleme den Code vollständig zu verstehen, das wird dann ein Ziel für die nächste Stunde sein.
+
+# Stunde vom 21.09.2026
