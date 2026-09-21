@@ -49,3 +49,4 @@ Mit unserem zweiten Servo hatten wir leider auch Probleme, da wir zwei Servos mi
 Wir haben weiter versucht zwei Servos mit einem Joystick zu steuern, zusätzlich wollten wir unsere Servos an dem PCA9685 16-Channel 12-Bit PWM Driver anschließen, um dadurch die Verkabelung zu vereinfachen. Um den PCA9685 16-Channel 12-Bit PWM Driver zu benutzen müssen wir unseren Code modifizieren, deswegen haben wir uns Beispiele für dazugehörigen Code angeschaut, um den Code zu verstehen und  ggf. Teile die wir brauchen zu übernehmen. Leider hatten wir ein paar Probleme den Code vollständig zu verstehen, das wird dann ein Ziel für die nächste Stunde sein.
 
 # Stunde vom 21.09.2026
+Heute haben wir das erste Mal den PCA9685 16-Channel 12-Bit PWM Driver angeschlossen und uns weiter zu dem dazugehörigen Code informiert. 
