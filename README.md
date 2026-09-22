@@ -36,11 +36,15 @@ Wir haben weiter nach einem Roboterarm gesucht. Wir haben erst nach einem 3 Fing
 Foto vom Arm/gripper
 
 # Stunde vom 07.09.2026
-Wir haben uns dazu entschieden, Idee mit dem 3D-gedruckten Roboterarm erstmal zu verschieben/ verwerfen und uns jetzt auf unser Proof of Concept zu konzentrieren. Dafür haben wir uns erstmal überlegt, welche Motoren wir brauchen, um den Rotoberarm zu bewegen und wie viele wir davon brauchen werden, damit der Roboterarm sich um 360 Grad drehen kann, zwei Gelenke hat, um überall im Umfeld, das für den Roboterarm in Reichweite liegt, den Greifen hin zu bewegen zu können. Außerdem muss der Roboterarm auch mit seinem Greifer greifen können, was uns zu dem Schluss führt hat, dass wir mindesten 4 Servos brauchen (einen für die 360 Grad Drehung, zwei für die beiden Gelenke und einen für den Greifer), für diese Motoren haben wir uns entschieden, da sie sich nach Winkeln drehen können. Leider müssen wir dadurch Abstriche bei der 360 Grad Drehung machen, weil sich die Servos nur um 180 Grad drehen können. Dadurch wird sich unser Roboterarm nur um 180 Grad drehen können, weitere Einschränkungen sollte es aber stand jetzt nicht geben. Während der Stunde haben wir uns außerdem die zur Verfügung stehenden Teile angeguckt und anschließend einen einfachen Plan für einen Stromkreis mit einem Mini Servo und einem Joystick gezeichnet. 
+Wir haben uns dazu entschieden, die Idee mit dem 3D-gedruckten Roboterarm erstmal zu verschieben/ verwerfen und uns jetzt auf unser Proof of Concept zu konzentrieren. Dafür haben wir uns erstmal überlegt, welche Motoren wir brauchen, um den Rotoberarm zu bewegen und wie viele wir davon brauchen werden, damit der Roboterarm sich um 360 Grad drehen kann, zwei Gelenke hat, um überall im Umfeld, das für den Roboterarm in Reichweite liegt, den Greifen hin zu bewegen zu können. Außerdem muss der Roboterarm auch mit seinem Greifer greifen können, was uns zu dem Schluss führt hat, dass wir mindesten 4 Servos brauchen (einen für die 360 Grad Drehung, zwei für die beiden Gelenke und einen für den Greifer), für diese Motoren haben wir uns entschieden, da sie sich nach Winkeln drehen können. Leider müssen wir dadurch Abstriche bei der 360 Grad Drehung machen, weil sich die Servos nur um 180 Grad drehen können. Dadurch wird sich unser Roboterarm nur um 180 Grad drehen können, weitere Einschränkungen sollte es aber stand jetzt nicht geben. Während der Stunde haben wir uns außerdem die zur Verfügung stehenden Teile angeguckt und anschließend einen einfachen Plan für einen Stromkreis mit einem Mini Servo und einem Joystick gezeichnet. 
 
 # Stunde vom 08.09.2026
 Wir haben den gezeichneten Stromkreis aus der letzten Stunde in die Realität umgesetzt und gezeigt, dass man einen Servo mit einem Joystick steuern kann. Dafür haben wir erst die den Arduino, den Servo, den Joystick und das Steckboard als Unterstützung wie in unserer Zeichnung zusammengebaut. Nach anfangs leichten Schwierigkeiten haben wir uns doch recht schnell hinein gefunden und konnten unser Konzept bestätigen. Anschließend haben wir nach einer Möglichkeit gesucht weitere Servos an den Kreis anzuschließen.
-Fotos vom Code und Stromkreis
+Foto vom Code und Stromkreis:
+
+
+
+
 
 # Stunde vom 14.09.2026
 In dieser Stunde wollten wir das erste Mal versuchen einen zweiten Servo an unseren Stromkreis anzuschließen, zusätzlich haben wir unseren Joystick mit einem doppelten Joystick ausgetauscht. Unser Plan war den gesamten Roboter mit diesen zwei Joystick zu steuern, leider hatte der doppelte Joystick Probleme deren Ursachen wir noch nicht beseitigen konnten, deswegen haben erstmal wieder unseren Joystick vom Anfang angeschlossen.
@@ -56,4 +60,6 @@ Dieses Foto haben wir dazu gefunden:
 <img width="600" height="441" alt="image" src="https://github.com/user-attachments/assets/d24d76d8-39e4-4fa9-8350-d374e3d4e126" />
 
 Außerdem haben wir uns Code für den PCA9685 16-Channel 12-Bit PWM Driver weiter angeschaut, unser Ziel für die nächste Stunde wird also sein den PCA9685 16-Channel 12-Bit PWM Driver mit dem Rest zum funktionieren zu bringen. Damit das auch nächste Stunde alles funktionieren kann, haben wir uns zur Sicherheit nochmal angeschaut wie die Joysticks genau funktionieren. Die Joysticks funktionieren durch ein 1024 mal 1024 großes Feld, das in X-Achse und Y-Achse alle Zahlen von 0 bis 1023 als Signal geben kann, wenn der Joystick also unbenutzt ist befindet er sich auf der Koordinate (512;512) und gibt dementsprechend auch dieses Signal. Es ist also von höchster Relevant, zu beachten, dass der Startpunkt des Joysticks nicht bei (0;0) ist.
+
 # Stunde vom 22.09.2026
+In dieser Stunde haben wir alles angeschlossen was auch gut funktioniert hat. Ein Problem was wir dabei hatten war allerdings, dass das Kabel mit dem die Servos mit Strom versorgt werden sollten zu stark war, deswegen haben wir die erstmal an den restlichen Stromkreis angeschlossen. 
