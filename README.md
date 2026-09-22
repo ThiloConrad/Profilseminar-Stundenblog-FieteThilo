@@ -16,6 +16,7 @@
   * [08.09.2026](#stunde-vom-08092026)
   * [14.09.2026](#stunde-vom-14092026)
   * [21.09.2026](#stunde-vom-21092026)
+  * [22.09.2026](#stunde-vom-21092026)
 </details>
 
 
@@ -50,3 +51,5 @@ Wir haben weiter versucht zwei Servos mit einem Joystick zu steuern, zusätzlich
 
 # Stunde vom 21.09.2026
 Heute haben wir das erste Mal den PCA9685 16-Channel 12-Bit PWM Driver angeschlossen und uns weiter zu dem dazugehörigen Code informiert. 
+
+# Stunde vom 22.09.2026
