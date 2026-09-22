@@ -55,4 +55,5 @@ Dieses Foto haben wir dazu gefunden:
 
 <img width="600" height="441" alt="image" src="https://github.com/user-attachments/assets/d24d76d8-39e4-4fa9-8350-d374e3d4e126" />
 
+Außerdem haben wir uns Code für den PCA9685 16-Channel 12-Bit PWM Driver weiter angeschaut, unser Ziel für die nächste Stunde wird also sein den PCA9685 16-Channel 12-Bit PWM Driver mit dem Rest zum funktionieren zu bringen. Damit das auch nächste Stunde alles funktionieren kann, haben wir uns zur Sicherheit nochmal angeschaut wie die Joysticks genau funktionieren. Die Joysticks funktionieren durch ein 1024 mal 1024 großes Feld, das in X-Achse und Y-Achse alle Zahlen von 0 bis 1023 als Signal geben kann, wenn der Joystick also unbenutzt ist befindet er sich auf der Koordinate (512;512) und gibt dementsprechend auch dieses Signal. Es ist also von höchster Relevant, zu beachten, dass der Startpunkt des Joysticks nicht bei (0;0) ist.
 # Stunde vom 22.09.2026
