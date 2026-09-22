@@ -51,6 +51,7 @@ Wir haben weiter versucht zwei Servos mit einem Joystick zu steuern, zusätzlich
 
 # Stunde vom 21.09.2026
 Heute haben wir das erste Mal den PCA9685 16-Channel 12-Bit PWM Driver angeschlossen und uns weiter zu dem dazugehörigen Code informiert. 
+
 <img width="600" height="441" alt="image" src="https://github.com/user-attachments/assets/d24d76d8-39e4-4fa9-8350-d374e3d4e126" />
 
 # Stunde vom 22.09.2026
