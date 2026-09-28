@@ -65,3 +65,4 @@ Außerdem haben wir uns Code für den PCA9685 16-Channel 12-Bit PWM Driver weite
 In dieser Stunde haben wir alles angeschlossen, was wir letzte Stunde vorbereitet haben, was auch gut funktioniert hat. Ein Problem was wir dabei hatten war allerdings, dass das Kabel mit dem die Servos mit Strom versorgt werden sollten zu stark war, deswegen haben wir die erstmal an den restlichen Stromkreis angeschlossen. Wir haben den Code geändert, dass die Servos sich erstmal wieder bewegen, auch wenn wir jetzt das Servo Board benutzen.
 
 # Stunde vom 28.09.2026
+Wir haben den Code für die Servos optimiert, sodass wir den kompletten Bewegungsradius der Servos ausnutzen können.
