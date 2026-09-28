@@ -62,6 +62,6 @@ Dieses Foto haben wir dazu gefunden:
 Außerdem haben wir uns Code für den PCA9685 16-Channel 12-Bit PWM Driver weiter angeschaut, unser Ziel für die nächste Stunde wird also sein den PCA9685 16-Channel 12-Bit PWM Driver mit dem Rest zum funktionieren zu bringen. Damit das auch nächste Stunde alles funktionieren kann, haben wir uns zur Sicherheit nochmal angeschaut wie die Joysticks genau funktionieren. Die Joysticks funktionieren durch ein 1024 mal 1024 großes Feld, das in X-Achse und Y-Achse alle Zahlen von 0 bis 1023 als Signal geben kann, wenn der Joystick also unbenutzt ist befindet er sich auf der Koordinate (512;512) und gibt dementsprechend auch dieses Signal. Es ist also von höchster Relevant, zu beachten, dass der Startpunkt des Joysticks nicht bei (0;0) ist.
 
 # Stunde vom 22.09.2026
-In dieser Stunde haben wir alles angeschlossen was auch gut funktioniert hat. Ein Problem was wir dabei hatten war allerdings, dass das Kabel mit dem die Servos mit Strom versorgt werden sollten zu stark war, deswegen haben wir die erstmal an den restlichen Stromkreis angeschlossen. 
+In dieser Stunde haben wir alles angeschlossen, was wir letzte Stunde vorbereitet haben, was auch gut funktioniert hat. Ein Problem was wir dabei hatten war allerdings, dass das Kabel mit dem die Servos mit Strom versorgt werden sollten zu stark war, deswegen haben wir die erstmal an den restlichen Stromkreis angeschlossen. Wir haben den Code geändert, dass die Servos sich erstmal wieder bewegen, auch wenn wir jetzt das Servo Board benutzen.
 
 # Stunde vom 28.09.2026
