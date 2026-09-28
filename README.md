@@ -63,3 +63,5 @@ Außerdem haben wir uns Code für den PCA9685 16-Channel 12-Bit PWM Driver weite
 
 # Stunde vom 22.09.2026
 In dieser Stunde haben wir alles angeschlossen was auch gut funktioniert hat. Ein Problem was wir dabei hatten war allerdings, dass das Kabel mit dem die Servos mit Strom versorgt werden sollten zu stark war, deswegen haben wir die erstmal an den restlichen Stromkreis angeschlossen. 
+
+# Stunde vom 28.09.2026
