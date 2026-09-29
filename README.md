@@ -65,4 +65,4 @@ Außerdem haben wir uns Code für den PCA9685 16-Channel 12-Bit PWM Driver weite
 In dieser Stunde haben wir alles angeschlossen, was wir letzte Stunde vorbereitet haben, was auch gut funktioniert hat. Ein Problem was wir dabei hatten war allerdings, dass das Kabel mit dem die Servos mit Strom versorgt werden sollten zu stark war, deswegen haben wir die erstmal an den restlichen Stromkreis angeschlossen. Wir haben den Code geändert, dass die Servos sich erstmal wieder bewegen, auch wenn wir jetzt das Servo Board benutzen.
 
 # Stunde vom 28.09.2026
-Wir haben den Code für die Servos optimiert, sodass wir den kompletten Bewegungsradius der Servos ausnutzen können.
+Wir haben uns weiter um die Überarbeitung des Codes für das Servo Board gekümmert. Dafür haben wir zuerst die minimale Frequenz und die maximale Frequenz des Servos auf dem Servo Board herausgefunden. Wir sind mit den Werten immer weiter runter/hoch gegangen, bis wir bei den Werten 100 als minimalen Wert und 550 als maximalen Wert herausgekommen sind. Anschließend haben wir angefangen den Code mit mehr Variablen zu strukturieren und den alten Code mit dem neuen Code zu ersetzen. 
