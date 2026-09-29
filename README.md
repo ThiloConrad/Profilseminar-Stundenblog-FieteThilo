@@ -17,6 +17,8 @@
   * [14.09.2026](#stunde-vom-14092026)
   * [21.09.2026](#stunde-vom-21092026)
   * [22.09.2026](#stunde-vom-21092026)
+  * [28.09.2026](#stunde-vom-28092026)
+  * [29.09.2026](#stunde-vom-29092026)
 </details>
 
 
@@ -66,3 +68,5 @@ In dieser Stunde haben wir alles angeschlossen, was wir letzte Stunde vorbereite
 
 # Stunde vom 28.09.2026
 Wir haben uns weiter um die Überarbeitung des Codes für das Servo Board gekümmert. Dafür haben wir zuerst die minimale Frequenz und die maximale Frequenz des Servos auf dem Servo Board herausgefunden. Wir sind mit den Werten immer weiter runter/hoch gegangen, bis wir bei den Werten 100 als minimalen Wert und 550 als maximalen Wert herausgekommen sind. Anschließend haben wir angefangen den Code mit mehr Variablen zu strukturieren und den alten Code mit dem neuen Code zu ersetzen. 
+
+# Stunde vom 29.09.2026
