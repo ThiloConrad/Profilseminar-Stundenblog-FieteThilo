@@ -79,6 +79,8 @@ In dieser Stunde haben wir alles angeschlossen, was wir letzte Stunde vorbereite
 Wir haben uns weiter um die Überarbeitung des Codes für das Servo Board gekümmert. Dafür haben wir zuerst die minimale Frequenz und die maximale Frequenz des Servos auf dem Servo Board herausgefunden. Wir sind mit den Werten immer weiter runter/hoch gegangen, bis wir bei den Werten 100 als minimalen Wert und 550 als maximalen Wert herausgekommen sind. Anschließend haben wir angefangen den Code mit mehr Variablen zu strukturieren und den alten Code mit dem neuen Code zu ersetzen. 
 
 # Stunde vom 29.09.2026
+Heute haben wir einen zweiten Joystick angeschlossen. Außerdem haben wir unsere Kabel in Teilen mit anderen ausgetauscht, die farblich passen und uns dadurch dabei helfen Ordnung zu behalten.
 Wir haben die Servos vom restlichen Stromkreis getrennt, da der Arduino nur dazu ausgelegt ist die Servos zu steuern und nicht dazu sie auch noch mit Storm zu versorgen. Außerdem haben wir versucht den Code so umzuschreiben, dass wir die Joysticks wieder
 
 # Stunde vom 05.10.2026
+
