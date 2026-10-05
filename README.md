@@ -21,6 +21,14 @@
   * [29.09.2026](#stunde-vom-29092026)
 </details>
 
+<details>
+<summary> <h1>OKTOBER</summary> 
+
+* [05.10.2026](#stunde-vom-05102026)
+
+  
+</details>
+
 
 
 # Stunde vom 24.08.2026
@@ -72,3 +80,5 @@ Wir haben uns weiter um die Überarbeitung des Codes für das Servo Board geküm
 
 # Stunde vom 29.09.2026
 Wir haben die Servos vom restlichen Stromkreis getrennt, da der Arduino nur dazu ausgelegt ist die Servos zu steuern und nicht dazu sie auch noch mit Storm zu versorgen. Außerdem haben wir versucht den Code so umzuschreiben, dass wir die Joysticks wieder
+
+# Stunde vom 05.10.2026
