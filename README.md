@@ -86,7 +86,7 @@ Wir haben uns weiter um die Überarbeitung des Codes für das Servo Board geküm
 # Stunde vom 29.09.2026
 Wir haben die Servos vom restlichen Stromkreis getrennt, da der Arduino nur dazu ausgelegt ist die Servos zu steuern und nicht dazu sie auch noch mit Storm zu versorgen. Außerdem haben wir erneut den Code umgeschrieben.
 
-<img width="500" height="375" alt="image" src="IMG_20260929_102650.jpg" />
+<img width="500" height="375" alt="image" src="IMG_20260929_102650.jpg" /> <img width="500" height="375" alt="image" src="IMG_20261005_134708.jpg" />
 
 
 # Stunde vom 05.10.2026
