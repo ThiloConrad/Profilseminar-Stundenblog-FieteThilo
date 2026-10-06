@@ -73,8 +73,7 @@ Wir haben weiter versucht zwei Servos mit einem Joystick zu steuern, zusätzlich
 Heute haben wir das erste Mal den PCA9685 16-Channel 12-Bit PWM Driver angeschlossen, dafür haben wir eine Website gesucht die ein entsprechendes Bild zu dem Schaltkreis hat.
 Dieses Foto haben wir dazu gefunden:
 
-<img width="500" height="375" alt="image" src="https://github.com/user-attachments/assets/385a0633-d00e-4a39-aecc-b722b2903c61" />
-<img width="500" height="375" alt="image" src="IMG_20260921_133431.jpg">
+<img width="500" height="375" alt="image" src="https://github.com/user-attachments/assets/385a0633-d00e-4a39-aecc-b722b2903c61" /> <img width="500" height="375" alt="image" src="IMG_20260921_133431.jpg">
 
 
 Außerdem haben wir uns Code für den PCA9685 16-Channel 12-Bit PWM Driver weiter angeschaut, unser Ziel für die nächsten Stunden wird also sein den PCA9685 16-Channel 12-Bit PWM Driver mit dem Rest zum funktionieren zu bringen. Damit das auch nächste Stunde alles funktionieren kann, haben wir uns zur Sicherheit nochmal angeschaut wie die Joysticks genau funktionieren. Die Joysticks funktionieren durch ein 1024 mal 1024 großes Feld, das in X-Achse und Y-Achse alle Zahlen von 0 bis 1023 als Signal geben kann, wenn der Joystick also unbenutzt ist befindet er sich auf der Koordinate (512;512) und gibt dementsprechend auch dieses Signal. Es ist also von höchster Relevant, zu beachten, dass der Startpunkt des Joysticks nicht bei (0;0) ist.
