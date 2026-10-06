@@ -30,7 +30,7 @@
   
 </details>
 
-
+<img src="IMG_20260921_133431.jpg">
 
 # Stunde vom 24.08.2026
 Wir haben den Blogpost erstellt und uns mit Markdown befasst. Wir haben erst überlegt ein Videospiel zu erstellen, diese Idee aber aufgrund der fehlenden Erfahrung verworfen.
