@@ -92,5 +92,6 @@ Wir haben die Servos vom restlichen Stromkreis getrennt, da der Arduino nur dazu
 # Stunde vom 05.10.2026
 Heute haben wir einen zweiten Joystick angeschlossen. Dadurch ist ein Problem, das wir vorher auch schon hatten und noch nicht lösen konnten, noch präsenter geworden. Unser Kabelmanagement war unübersichtlich und unpraktisch, manche Kabel waren zu kurz und keine Kabel waren wirklich farblich aufeinander abgestimmt, z.B. waren die Kabel in den 5V Anschlüssen fast alle in verschiedenen Farben. Da wir bisher nur eine sehr begrenzte Anzahl an Kabel hatten und erst heute Zugang zu mehr Kabel bekommen haben, konnten wir erst heute unser schlechtes Kabelmanagement beheben.
 
+<img width="500" height="375" alt="image" src="IMG_20261005_134622.jpg" />
 # Stunde vom 06.10.2026
 In dieser Stunde haben wir Kommentare zu unserem Code hinzugefügt.
