@@ -46,7 +46,8 @@ Wir haben weiter nach einem Roboterarm gesucht. Wir haben erst nach einem 3 Fing
 
 Foto vom Arm/gripper
 
-<img width="500" height="375" alt="image" src="https://github.com/user-attachments/assets/c72d651e-7bcf-4ff2-8435-03c3684ee722" />
+<img width="500" height="375" alt="image" src="https://github.com/user-attachments/assets/c72d651e-7bcf-4ff2-8435-03c3684ee722" /> ![Uploading image.png…]()
+
 
 
 # Stunde vom 07.09.2026
