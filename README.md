@@ -86,6 +86,8 @@ Wir haben uns weiter um die Überarbeitung des Codes für das Servo Board geküm
 # Stunde vom 29.09.2026
 Wir haben die Servos vom restlichen Stromkreis getrennt, da der Arduino nur dazu ausgelegt ist die Servos zu steuern und nicht dazu sie auch noch mit Storm zu versorgen. Außerdem haben wir versucht den Code so umzuschreiben, dass wir die Joysticks wieder
 
+
+
 # Stunde vom 05.10.2026
 Heute haben wir einen zweiten Joystick angeschlossen. Dadurch ist ein Problem, das wir vorher auch schon hatten und noch nicht lösen konnten, noch präsenter geworden. Unser Kabelmanagement war unübersichtlich und unpraktisch, manche Kabel waren zu kurz und keine Kabel waren wirklich farblich aufeinander abgestimmt, z.B. waren die Kabel in den 5V Anschlüssen fast alle in verschiedenen Farben. Da wir bisher nur eine sehr begrenzte Anzahl an Kabel hatten und erst heute Zugang zu mehr Kabel bekommen haben, konnten wir erst heute unser schlechtes Kabelmanagement beheben.
 
