@@ -58,6 +58,7 @@ Wir haben uns dazu entschieden, die Idee mit dem 3D-gedruckten Roboterarm erstma
 Wir haben den gezeichneten Stromkreis aus der letzten Stunde in die Realität umgesetzt und gezeigt, dass man einen Servo mit einem Joystick steuern kann. Dafür haben wir erst die den Arduino, den Servo, den Joystick und das Steckboard als Unterstützung wie in unserer Zeichnung zusammengebaut. Nach anfangs leichten Schwierigkeiten haben wir uns doch recht schnell hinein gefunden und konnten unser Konzept bestätigen. Anschließend haben wir nach einer Möglichkeit gesucht weitere Servos an den Kreis anzuschließen.
 Foto vom Code und Stromkreis:
 
+<img width="500" height="375" alt="Joystick_proof_of_concept Code Screenshot" src="https://github.com/user-attachments/assets/7909247d-d6dd-4475-b96d-9dc6c6b639d5" />
 
 
 
@@ -93,5 +94,6 @@ Wir haben die Servos vom restlichen Stromkreis getrennt, da der Arduino nur dazu
 Heute haben wir einen zweiten Joystick angeschlossen. Dadurch ist ein Problem, das wir vorher auch schon hatten und noch nicht lösen konnten, noch präsenter geworden. Unser Kabelmanagement war unübersichtlich und unpraktisch, manche Kabel waren zu kurz und keine Kabel waren wirklich farblich aufeinander abgestimmt, z.B. waren die Kabel in den 5V Anschlüssen fast alle in verschiedenen Farben. Da wir bisher nur eine sehr begrenzte Anzahl an Kabel hatten und erst heute Zugang zu mehr Kabel bekommen haben, konnten wir erst heute unser schlechtes Kabelmanagement beheben.
 
 <img width="500" height="375" alt="image" src="IMG_20261005_134622.jpg" />
+
 # Stunde vom 06.10.2026
 In dieser Stunde haben wir Kommentare zu unserem Code hinzugefügt.
