@@ -85,15 +85,32 @@ In dieser Stunde haben wir alles angeschlossen, was wir letzte Stunde vorbereite
 Wir haben uns weiter um die Überarbeitung des Codes für das Servo Board gekümmert. Dafür haben wir zuerst die minimale Frequenz und die maximale Frequenz des Servos auf dem Servo Board herausgefunden. Wir sind mit den Werten immer weiter runter/hoch gegangen, bis wir bei den Werten 100 als minimalen Wert und 550 als maximalen Wert herausgekommen sind. Anschließend haben wir angefangen den Code mit mehr Variablen zu strukturieren und den alten Code mit dem neuen Code zu ersetzen. 
 
 # Stunde vom 29.09.2026
-Wir haben die Servos vom restlichen Stromkreis getrennt, da der Arduino nur dazu ausgelegt ist die Servos zu steuern und nicht dazu sie auch noch mit Storm zu versorgen. Außerdem haben wir erneut den Code umgeschrieben.
+Wir haben die Servos vom restlichen Stromkreis getrennt, da der Arduino nur dazu ausgelegt ist die Servos zu steuern und nicht dazu sie auch noch mit Storm zu versorgen. Außerdem haben wir erneut den Code umgeschrieben, um in freundlicher für das Hinzufügen von neuen Teilen zu machen. Wir haben zum Beispiel die Variablen mit zahlen nummeriert, dass wir für weitere Joysticks und Servos unseren Teil nur kopieren und die Nummer dahinter ändern müssen.
 
-<img width="500" height="375" alt="image" src="IMG_20260929_102650.jpg" /> <img width="500" height="375" alt="image" src="IMG_20261005_134708.jpg" />
+<img width="500" height="375" alt="image" src="IMG_20260929_102650.jpg" /> 
+<img width="500" height="375" alt="Nummerierte Variablen" src="https://github.com/user-attachments/assets/3e125635-6111-40c5-92c5-cf2a5a3f2036" />
 
 
 # Stunde vom 05.10.2026
 Heute haben wir einen zweiten Joystick angeschlossen. Dadurch ist ein Problem, das wir vorher auch schon hatten und noch nicht lösen konnten, noch präsenter geworden. Unser Kabelmanagement war unübersichtlich und unpraktisch, manche Kabel waren zu kurz und keine Kabel waren wirklich farblich aufeinander abgestimmt, z.B. waren die Kabel in den 5V Anschlüssen fast alle in verschiedenen Farben. Da wir bisher nur eine sehr begrenzte Anzahl an Kabel hatten und erst heute Zugang zu mehr Kabel bekommen haben, konnten wir erst heute unser schlechtes Kabelmanagement beheben.
 
 <img width="500" height="375" alt="image" src="IMG_20261005_134622.jpg" />
+<img width="500" height="375" alt="image" src="IMG_20261005_134708.jpg" />
 
 # Stunde vom 06.10.2026
-In dieser Stunde haben wir Kommentare zu unserem Code hinzugefügt.
+Wir haben heute in unserem Code den zweiten Joystick, sowie 2 weitere Servos angeschlossen. Dafür haben wir unsere Bekannte if-else Schleife kopiert und die Zahlen geändert und neue Variablen erstellt. Nach dem wir alle Delays von 50 auf 10 umgestellt haben, konnten wir alle Servos mit den Joysticks in einer flüssigen Bewegung steuern. Das letzte Problem, was wir bis zum Ende noch nicht lösen konnten war, dass wir die Servos am Anfang nicht auf einen Startwert bringen konnten, da der Code sonst nicht funktioniert. Ohne den Teil wackeln die Servos am Anfang beim Anschließen manchmal, was bei einem Roboter nicht passieren darf.
+
+
+<img width="472" height="513" alt="if-else Schleife 2 Joysticks, 4 Servos 1  Joystick" src="https://github.com/user-attachments/assets/3b0eae93-0d74-4825-94e4-c1d888199bd1" />
+<img width="412" height="490" alt="if-else Schleife 2 Joysticks, 4 Servos 2  Joystick" src="https://github.com/user-attachments/assets/683e2ecc-322b-4874-80c5-77a0fcc472e2" />
+
+Variablen:
+
+<img width="342" height="135" alt="Beschriftete Variablen 2 Joysticks, 4 Servos" src="https://github.com/user-attachments/assets/09ebef8a-a9e8-4e06-9d24-34678215582b" />
+
+Aufbau:
+
+<img width="400" height="300" alt="neuer Stromkreis 2 Joysticks, 4 Servos" src="https://github.com/user-attachments/assets/812a1a08-ecfd-4d57-be71-a5e825497db8" />
+<img width="300" height="400" alt="4 Servos Bild" src="https://github.com/user-attachments/assets/0af53e64-0197-4905-87aa-9f55ec6b1226" />
+
+
