@@ -98,7 +98,7 @@ Heute haben wir einen zweiten Joystick angeschlossen. Dadurch ist ein Problem, d
 <img width="500" height="375" alt="image" src="IMG_20261005_134708.jpg" />
 
 # Stunde vom 06.10.2026
-Wir haben heute in unserem Code den zweiten Joystick, sowie 2 weitere Servos angeschlossen. Dafür haben wir unsere Bekannte if-else Schleife kopiert und die Zahlen geändert und neue Variablen erstellt. Nach dem wir alle Delays von 50 auf 10 umgestellt haben, konnten wir alle Servos mit den Joysticks in einer flüssigen Bewegung steuern. Das letzte Problem, was wir bis zum Ende noch nicht lösen konnten war, dass wir die Servos am Anfang nicht auf einen Startwert bringen konnten, da der Code sonst nicht funktioniert. Ohne den Teil wackeln die Servos am Anfang beim Anschließen manchmal, was bei einem Roboter nicht passieren darf.
+Wir haben heute in unserem Code den zweiten Joystick, sowie 2 weitere Servos angeschlossen. Dafür haben wir unsere Bekannte if-else Schleife kopiert und die Zahlen geändert und neue Variablen erstellt. Nach dem wir alle Delays von 50 auf 10 umgestellt haben, konnten wir alle Servos mit den Joysticks in einer flüssigen Bewegung steuern. Das letzte Problem, was wir bis zum Ende noch nicht lösen konnten war, dass wir die Servos am Anfang nicht auf einen Startwert bringen konnten, da der Code sonst nicht funktioniert. Ohne den Teil, wackeln die Servos am Anfang beim Anschließen manchmal, was bei einem Roboter nicht passieren darf.
 
 if-else Schleifen:
 
