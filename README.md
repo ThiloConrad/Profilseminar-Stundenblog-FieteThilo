@@ -117,4 +117,5 @@ Aufbau:
 <img width="400" height="300" alt="neuer Stromkreis 2 Joysticks, 4 Servos" src="https://github.com/user-attachments/assets/812a1a08-ecfd-4d57-be71-a5e825497db8" />
 <img width="300" height="400" alt="4 Servos Bild" src="https://github.com/user-attachments/assets/0af53e64-0197-4905-87aa-9f55ec6b1226" />
 
+#Stunde vom 26.10.2026
 
