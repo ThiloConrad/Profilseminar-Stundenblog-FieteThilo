@@ -122,5 +122,7 @@ Wir haben heute unseren Blog verbessert und nochmal weitere Fotos hinzugefügt.
 
 # Stunde vom 27.10.2026
 Wir haben uns darüber Gedanken gemacht welchen Roboterarm wir benutzen. Da unser Code jetzt funktioniert und die Servos sich richtig Drehen wäre der nächste Schritt die Servos an einen Roboterarm zu bauen. Wir haben uns fürs erste dazu entschieden, diesen schon aufgebauten Roboterarm zu benutzen:
-<img width="500" height="375" alt ="image" src="IMG_20261027_101355.jpg"/>
 
+<img width="400" height="450" alt ="image" src="IMG_20261027_101355.jpg"/>
+
+Da wir es als wahrscheinlich hielten, dass unsere Servos sich manchen Stellen überdrehen könnten, haben wir uns erstmal Gedanken dazu gemacht, wie weit sich die Servos an welchen Stellen drehen dürfen und in welcher Abhängigkeit diese maximale Rotation eines Servos zu der Rotation anderer Servos steht. Der untere Servo (für die Drehung) und der obere Servo (für das Greifen) stehen in keiner Abhängigkeit zu anderen Servos, außerdem ist von dem Greifarmset vorgesehen, dass diese Servos sich auch maximal drehen können. Deswegen müssen wir für diese beiden Servos nichts am Code ändern. Unsere anderen beiden Servos (für Bewegung nach Oben, Unten, Vorne und Hinten) stehen allerdings in einer bestimmten Abhängigkeit. Wir haben an dem Roboterarm durch manuelles bewegen herausfinden könnten, dass der Servo, der primär für die Steuerung nach Oben und nach Unten zuständig ist (beide Servos sind für die Steuerung nach Oben/Unten und Vorne/Hinten zuständig 
