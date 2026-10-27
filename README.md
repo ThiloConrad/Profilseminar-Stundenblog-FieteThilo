@@ -119,3 +119,6 @@ Aufbau:
 
 # Stunde vom 26.10.2026
 Wir haben heute unseren Blog verbessert und nochmal weitere Fotos hinzugefügt.
+
+# Stunde vom 27.10.2026
+
