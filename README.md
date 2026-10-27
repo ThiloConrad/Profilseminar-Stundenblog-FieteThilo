@@ -121,4 +121,4 @@ Aufbau:
 Wir haben heute unseren Blog verbessert und nochmal weitere Fotos hinzugefügt.
 
 # Stunde vom 27.10.2026
-Wir haben uns darüber Gedanken gemacht welchen Roboterarm wir benutzen. Da unser Code jetzt funktioniert und die Servos sich richtig Drehen wäre der nächste Schritt die Servos an einen Roboterarm zu bauen. Wir haben uns fürs erste dazu entschieden, diesen schon aufgebauten Roboterarm zu benutzen:,
+Wir haben uns darüber Gedanken gemacht welchen Roboterarm wir benutzen. Da unser Code jetzt funktioniert und die Servos sich richtig Drehen wäre der nächste Schritt die Servos an einen Roboterarm zu bauen. Wir haben uns fürs erste dazu entschieden, diesen schon aufgebauten Roboterarm zu benutzen:
