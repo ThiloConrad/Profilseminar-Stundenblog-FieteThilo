@@ -75,7 +75,7 @@ Wir haben weiter versucht zwei Servos mit einem Joystick zu steuern, zusätzlich
 
 # Stunde vom 21.09.2026
 Heute haben wir das erste Mal den PCA9685 16-Channel 12-Bit PWM Driver angeschlossen, dafür haben wir eine Website gesucht die ein entsprechendes Bild zu dem Schaltkreis hat.
-Dieses Foto haben wir dazu gefunden:
+Diesen [Schaltkreis](https://learn.adafruit.com/16-channel-pwm-servo-driver?view=all) haben wir dazu gefunden:
 
 <img width="500" height="375" alt="image" src="https://github.com/user-attachments/assets/385a0633-d00e-4a39-aecc-b722b2903c61" /> <img width="500" height="375" alt="image" src="IMG_20260921_133431.jpg">
 
