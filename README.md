@@ -30,6 +30,13 @@
 * [27.10.2026](#stunde-vom-27102026)
 </details>
 
+<details>
+<summary> <h1>November</summary> 
+
+* [02.10.2026](#stunde-vom-05102026)
+* [03.10.2026](#stunde-vom-06102026)
+</details>
+
 
 # Stunde vom 24.08.2026
 Wir haben den Blogpost erstellt und uns mit Markdown befasst. Wir haben erst überlegt ein Videospiel zu erstellen, diese Idee aber aufgrund der fehlenden Erfahrung verworfen.
