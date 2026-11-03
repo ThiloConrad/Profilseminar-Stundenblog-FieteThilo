@@ -25,9 +25,9 @@
 <summary> <h1>OKTOBER</summary> 
 
 * [05.10.2026](#stunde-vom-05102026)
-* [06.10.2026](#stunde-vom-05102026)
-* [26.10.2026](#stunde-vom-05102026)
-* [27.10.2026](#stunde-vom-05102026)
+* [06.10.2026](#stunde-vom-06102026)
+* [26.10.2026](#stunde-vom-26102026)
+* [27.10.2026](#stunde-vom-27102026)
 </details>
 
 
