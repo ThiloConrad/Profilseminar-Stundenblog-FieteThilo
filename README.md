@@ -147,4 +147,5 @@ Heute haben wir nichts geschafft, weil wir Mathe geschrieben hatten und nicht me
 
 # Stunde vom 10.11.2026
 
+Heute haben wir den Roboterarm in Teilen auseinandergebaut, um mit dem Code vom 03.11 die benötigten => maximalen Bewegungsradien herauszufinden und richtig einzustellen. Das Auseinanderbauen war nötig um den Roboterarm beim Ausprobieren nicht zu beschädigen.
 
