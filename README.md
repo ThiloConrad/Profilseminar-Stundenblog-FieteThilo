@@ -140,4 +140,4 @@ Alle Servos außer Servo 1 (Drehung) können sich nicht um volle 180 Grad drehen
 # Stunde vom 03.11.2026
 
 # Stunde vom 09.11.2026
-Heute haben wir nichts geschafft, weil wir Mathe geschrieben hatten und nicht mehr denken konnten :(.
+Heute haben wir nichts geschafft, weil wir Mathe geschrieben hatten und nicht mehr konnten :(
