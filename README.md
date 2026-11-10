@@ -149,6 +149,9 @@ Heute haben wir nichts geschafft, weil wir Mathe geschrieben hatten und nicht me
 
 Heute haben wir den Roboterarm in Teilen auseinandergebaut, um mit dem Code vom 03.11 die benötigten => maximalen Bewegungsradien herauszufinden und richtig einzustellen. Das Auseinanderbauen war nötig um den Roboterarm beim Ausprobieren nicht zu beschädigen.
 
-Foto vom auseinandergebauten Servo:
+Foto vom auseinandergebauten Roboterarm/ vor dem Auseinanderbauen:
 
-<img width="400" height="450" alt ="image" src="IMG_20261110_102410.jpg"/>
+<img width="400" height="450" alt ="image" src="IMG_20261110_102410.jpg"/> <img width="400" height="450" alt ="image" src="IMG_20261110_094630.jpg"/>
+
+
+
