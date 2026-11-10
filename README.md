@@ -33,8 +33,10 @@
 <details>
 <summary> <h1>November</summary> 
 
-* [02.10.2026](#stunde-vom-05102026)
-* [03.10.2026](#stunde-vom-06102026)
+* [02.11.2026](#stunde-vom-05102026)
+* [03.11.2026](#stunde-vom-06102026)
+* [09.11.2026](#stunde-vom-05102026)
+* [10.11.2026](#stunde-vom-06102026)
 </details>
 
 
@@ -139,5 +141,10 @@ Alle Servos außer Servo 1 (Drehung) können sich nicht um volle 180 Grad drehen
 
 # Stunde vom 03.11.2026
 Heute haben wir den Code so geändert, dass wir für jeden Servo den Bewegungsradius einzeln einschränken können, um diese so anzupassen, dass wir Beschädigungen am Roboterarm verhindern.
+
 # Stunde vom 09.11.2026
 Heute haben wir nichts geschafft, weil wir Mathe geschrieben hatten und nicht mehr konnten :(
+
+# Stunde vom 10.11.2026
+
+
