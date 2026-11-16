@@ -153,5 +153,5 @@ Foto vom auseinandergebauten Roboterarm/ vor dem Auseinanderbauen (von unten):
 
 <img width="400" height="450" alt ="image" src="IMG_20261110_102410.jpg"/> <img width="400" height="450" alt ="image" src="IMG_20261110_094630.jpg"/>
 
-Außerdem haben wir den auf den Bildern zu sehenden Servo 4 (Greifen) ausgetauscht, da der nicht mehr funktioniert hat. Im Anschluss brauchten wir ein Verlängerungskabel, weil unser neuer Servo nur ein Kabel hat was zu kurz ist.
+Außerdem haben wir den auf den Bildern zu sehenden Servo 4 (Greifen) ausgetauscht, da der nicht mehr funktioniert hat dazu brauchten wir auch noch ein Verlängerungskabel, weil unser neuer Servo nur ein Kabel hat was zu kurz ist.
 
