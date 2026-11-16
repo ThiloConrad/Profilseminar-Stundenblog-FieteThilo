@@ -33,10 +33,11 @@
 <details>
 <summary> <h1>November</summary> 
 
-* [02.11.2026](#stunde-vom-05102026)
-* [03.11.2026](#stunde-vom-06102026)
-* [09.11.2026](#stunde-vom-05102026)
-* [10.11.2026](#stunde-vom-06102026)
+* [02.11.2026](#stunde-vom-02112026)
+* [03.11.2026](#stunde-vom-03112026)
+* [09.11.2026](#stunde-vom-09112026)
+* [10.11.2026](#stunde-vom-10112026)
+* [16.11.2026](#stunde-vom-16112026)
 </details>
 
 
