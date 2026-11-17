@@ -16,7 +16,7 @@
   * [08.09.2026](#stunde-vom-08092026)
   * [14.09.2026](#stunde-vom-14092026)
   * [21.09.2026](#stunde-vom-21092026)
-  * [22.09.2026](#stunde-vom-21092026)
+  * [22.09.2026](#stunde-vom-22092026)
   * [28.09.2026](#stunde-vom-28092026)
   * [29.09.2026](#stunde-vom-29092026)
 </details>
@@ -38,6 +38,7 @@
 * [09.11.2026](#stunde-vom-09112026)
 * [10.11.2026](#stunde-vom-10112026)
 * [16.11.2026](#stunde-vom-16112026)
+* [17.11.2026](#stunde-vom-17112026)
 </details>
 
 
@@ -159,3 +160,5 @@ Außerdem haben wir den auf den Bildern zu sehenden Servo 4 (Greifen) ausgetausc
 # Stunde vom 16.11.2026
 
 Heute haben wir Fehler im Code behoben und versucht den Servo 4 (Greifen) richtig einzustellen.
+
+# Stunde vom 17.11.2026
