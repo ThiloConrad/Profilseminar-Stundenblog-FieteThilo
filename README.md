@@ -159,8 +159,9 @@ Außerdem haben wir den auf den Bildern zu sehenden Servo 4 (Greifen) ausgetausc
 
 # Stunde vom 16.11.2026
 
-Heute haben wir Fehler im Code behoben und versucht den Servo 4 (Greifen) richtig einzustellen.
+Heute haben wir Fehler im Code behoben und versucht den Servo 4 (Greifen) und Servo 1 (Drehung) richtig einzustellen.
 
 # Stunde vom 17.11.2026
 
 Heute haben wir den Servo 4 so gecodet, dass der Greifer sich nicht vollständig zu drehen kann, damit nichts beschädigt wird. Für die Funktionalität des Greifers ist das egal, da beim Greifen der Greifer auch nie vollständig zu gedreht ist.
+Der Servo 1 wurde richtig eingestellt und funktioniert jetzt auch.
