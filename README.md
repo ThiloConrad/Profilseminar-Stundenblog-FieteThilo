@@ -158,4 +158,4 @@ Außerdem haben wir den auf den Bildern zu sehenden Servo 4 (Greifen) ausgetausc
 
 # Stunde vom 16.11.2026
 
-Heute haben wir Fehler im Code behoben und den Servo 4 (Greifen) versucht richtig einzustellen.
+Heute haben wir Fehler im Code behoben und versucht den Servo 4 (Greifen) richtig einzustellen.
