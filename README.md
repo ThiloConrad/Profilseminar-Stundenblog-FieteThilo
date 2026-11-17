@@ -162,3 +162,5 @@ Außerdem haben wir den auf den Bildern zu sehenden Servo 4 (Greifen) ausgetausc
 Heute haben wir Fehler im Code behoben und versucht den Servo 4 (Greifen) richtig einzustellen.
 
 # Stunde vom 17.11.2026
+
+Thilo hat Sachen gemacht die keinen Sinn machen :( ich habe versucht ihn zu überzeugen, dass das nicht sinnvoll ist, aber er wollte nichts davon wissen und hat mich gezwungen den Block zu schreiben :(
