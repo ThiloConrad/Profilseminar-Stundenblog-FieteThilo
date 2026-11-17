@@ -163,4 +163,4 @@ Heute haben wir Fehler im Code behoben und versucht den Servo 4 (Greifen) richti
 
 # Stunde vom 17.11.2026
 
-Thilo hat Sachen gemacht die keinen Sinn machen :( ich habe versucht ihn zu überzeugen, dass das nicht sinnvoll ist, aber er wollte nichts davon wissen und hat mich gezwungen den Block zu schreiben :(
+Heute haben wir den Servo 4 so gecodet, dass der Greifer sich nicht vollständig zu drehen kann, damit nichts beschädigt wird. Für die Funktionalität des Greifers ist das egal, da beim Greifen der Greifer auch nie vollständig zu gedreht ist.
