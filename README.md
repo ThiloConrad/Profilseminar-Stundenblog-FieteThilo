@@ -39,6 +39,7 @@
 * [10.11.2026](#stunde-vom-10112026)
 * [16.11.2026](#stunde-vom-16112026)
 * [17.11.2026](#stunde-vom-17112026)
+* [23.11.2026](#stunde-vom-17112026)
 </details>
 
 
@@ -166,3 +167,6 @@ Heute haben wir Fehler im Code behoben und versucht den Servo 4 (Greifen) und Se
 Heute haben wir den Servo 4 so gecodet, dass der Greifer sich nicht vollständig zu drehen kann, damit nichts beschädigt wird. Für die Funktionalität des Greifers ist das egal, da beim Greifen der Greifer auch nie vollständig zu gedreht ist.
 Der Servo 1 wurde richtig eingestellt und funktioniert jetzt auch.
 Außerdem haben wir angefangen den Code für das Verhältnis zwischen Servo 2 (Vorne/Hinten) und Servo 3 (Oben/Unten) zu schreiben, also wie weit sich welcher Servo drehen darf wenn der andere an einer bestimmten Position ist.
+
+# Stunde vom 23.11.2026
+
