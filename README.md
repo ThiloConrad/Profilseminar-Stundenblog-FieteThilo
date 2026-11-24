@@ -39,7 +39,8 @@
 * [10.11.2026](#stunde-vom-10112026)
 * [16.11.2026](#stunde-vom-16112026)
 * [17.11.2026](#stunde-vom-17112026)
-* [23.11.2026](#stunde-vom-17112026)
+* [23.11.2026](#stunde-vom-23112026)
+* [24.11.2026](#stunde-vom-24112026)
 </details>
 
 
@@ -143,6 +144,7 @@ Da wir es als wahrscheinlich hielten, dass unsere Servos sich manchen Stellen ü
 Alle Servos außer Servo 1 (Drehung) können sich nicht um volle 180 Grad drehen. Dies schränkt unseren Roboterarm nicht ein, kann ihn aber beschädigen wenn die Servos sich zu weit drehen. Da schon Servos in dem Roboterarm eingebaut sind, fest verschraubt sind und wir nicht wissen von welchem Winkel zu welchem Winkel sie sich drehen dürfen, haben wir versuch die Servos auszulesen, was aber bei diesen Servos nicht möglich ist. Zuerst hatten wir überlegt, ob wir die Servos nicht einfach herausschrauben. Diese Idee haben wir aber erstmal verworfen da wir Angst hatten den Roboterarm zu beschädigen.
 
 # Stunde vom 03.11.2026
+
 Heute haben wir den Code so geändert, dass wir für jeden Servo den Bewegungsradius einzeln einschränken können, um diese so anzupassen, dass wir Beschädigungen am Roboterarm verhindern.
 
 # Stunde vom 09.11.2026
@@ -164,9 +166,12 @@ Heute haben wir Fehler im Code behoben und versucht den Servo 4 (Greifen) und Se
 
 # Stunde vom 17.11.2026
 
-Heute haben wir den Servo 4 so gecodet, dass der Greifer sich nicht vollständig zu drehen kann, damit nichts beschädigt wird. Für die Funktionalität des Greifers ist das egal, da beim Greifen der Greifer auch nie vollständig zu gedreht ist.
+Heute haben wir den Servo 4 (Greifen) so gecodet, dass der Greifer sich nicht vollständig zu drehen kann, damit nichts beschädigt wird. Für die Funktionalität des Greifers ist das egal, da beim Greifen der Greifer auch nie vollständig zu gedreht ist.
 Der Servo 1 wurde richtig eingestellt und funktioniert jetzt auch.
 Außerdem haben wir angefangen den Code für das Verhältnis zwischen Servo 2 (Vorne/Hinten) und Servo 3 (Oben/Unten) zu schreiben, also wie weit sich welcher Servo drehen darf wenn der andere an einer bestimmten Position ist.
 
 # Stunde vom 23.11.2026
 
+Heute haben wir uns die If-Schleifen für die Servos überlegt, die verhindern, dass die Servos sich überdrehen.
+
+# Stunde vom 24.11.2026
