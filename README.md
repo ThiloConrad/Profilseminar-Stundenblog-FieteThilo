@@ -31,7 +31,7 @@
 </details>
 
 <details>
-<summary> <h1>November</summary> 
+<summary> <h1>NOVEMBER</summary> 
 
 * [02.11.2026](#stunde-vom-02112026)
 * [03.11.2026](#stunde-vom-03112026)
@@ -41,8 +41,13 @@
 * [17.11.2026](#stunde-vom-17112026)
 * [23.11.2026](#stunde-vom-23112026)
 * [24.11.2026](#stunde-vom-24112026)
+* [30.11.2026](#stunde-vom-30112026)
 </details>
+<summary> <h1>DEZEMBER</summary> 
 
+* [07.12.2026](#stunde-vom-07122026)
+
+</details>
 
 # Stunde vom 24.08.2026
 Wir haben den Blogpost erstellt und uns mit Markdown befasst. Wir haben erst überlegt ein Videospiel zu erstellen, diese Idee aber aufgrund der fehlenden Erfahrung verworfen.
@@ -167,7 +172,7 @@ Heute haben wir Fehler im Code behoben und versucht den Servo 4 (Greifen) und Se
 # Stunde vom 17.11.2026
 
 Heute haben wir den Servo 4 (Greifen) so gecodet, dass der Greifer sich nicht vollständig zu drehen kann, damit nichts beschädigt wird. Für die Funktionalität des Greifers ist das egal, da beim Greifen der Greifer auch nie vollständig zu gedreht ist.
-Der Servo 1 wurde richtig eingestellt und funktioniert jetzt auch.
+Der Servo 1 wurde richtig eingestellt und funktioniert jetzt auch. Jetzt können wir alle 4 Servos des Roboters einzeln steuern.
 Außerdem haben wir angefangen den Code für das Verhältnis zwischen Servo 2 (Vorne/Hinten) und Servo 3 (Oben/Unten) zu schreiben, also wie weit sich welcher Servo drehen darf wenn der andere an einer bestimmten Position ist.
 
 # Stunde vom 23.11.2026
@@ -175,3 +180,10 @@ Außerdem haben wir angefangen den Code für das Verhältnis zwischen Servo 2 (V
 Heute haben wir uns die If-Schleifen für die Servos überlegt, die verhindern, dass die Servos sich überdrehen. Wir haben uns dazu entschieden die Servos zu stoppen, wenn sie ihren Bewegungsradius überschreiten wollen. Dadurch kann man sie nur noch in eine Richtung steuern, bis sie wieder weit genug im Bereich sind, um sich in beide Richtungen zu bewegen. 
 
 # Stunde vom 24.11.2026
+Wir haben heute die Schleifen für die Servos 2 und 3 geschrieben. Hierbei kam das Problem auf, dass die zwei Servos Spiegelverkehrt angebracht. Fährt sich der Roboterarm aus geht der Positionswert des einen Servos hoch, während der Positionswert des anderen Servos runter geht.
+
+# Stunde vom 30.11.2026
+Wir haben weiter an einer Problemlösung gearbeitet sind dort aber nicht viel weiter gekommen. Außerdem haben wir an unserem Blog weiter gearbeitet.
+
+# Stunde vom 07.12.2026
+Wir haben heute an unserer Projektseite gearbeitet.
