@@ -43,6 +43,7 @@
 * [24.11.2026](#stunde-vom-24112026)
 * [30.11.2026](#stunde-vom-30112026)
 </details>
+<details>
 <summary> <h1>DEZEMBER</summary> 
 
 * [07.12.2026](#stunde-vom-07122026)
