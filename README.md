@@ -172,6 +172,6 @@ Außerdem haben wir angefangen den Code für das Verhältnis zwischen Servo 2 (V
 
 # Stunde vom 23.11.2026
 
-Heute haben wir uns die If-Schleifen für die Servos überlegt, die verhindern, dass die Servos sich überdrehen.
+Heute haben wir uns die If-Schleifen für die Servos überlegt, die verhindern, dass die Servos sich überdrehen. Wir haben uns dazu entschieden die Servos zu stoppen, wenn sie ihren Bewegungsradius überschreiten wollen. Dadurch kann man sie nur noch in eine Richtung steuern, bis sie wieder weit genug im Bereich sind, um sich in beide Richtungen zu bewegen. 
 
 # Stunde vom 24.11.2026
