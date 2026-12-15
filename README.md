@@ -47,7 +47,7 @@
 <summary> <h1>DEZEMBER</summary> 
 
 * [07.12.2026](#stunde-vom-07122026)
-
+* [07.12.2026](#stunde-vom-07122026)
 </details>
 
 # Stunde vom 24.08.2026
@@ -188,3 +188,11 @@ Wir haben weiter an einer Problemlösung gearbeitet sind dort aber nicht viel we
 
 # Stunde vom 07.12.2026
 Wir haben heute an unserer Projektseite gearbeitet.
+
+# Stunde vom 14.12.2026
+Wir habe unsere Projektseite weiter verbessert, weitere Texte hinzugefügt und unseren block, sowie ein Video von unserem Roboterarm in Aktion verlinkt.
+
+# Stunde vom 15.12.2026
+Heute haben wir neue Ideen gesammelt um uns ein neues Ziel für die nächste Zeit setzen zu können. (Falls wir nächstes Halbjahr an dem Projekt weiterarbeiten)
+Folgende Ideen haben wir bis jetzt: 1. Den Roboterarm benutzerfreundlicher machen. Unser Roboterarm ist zwar voll funktionstüchtig, allerdings ist es für einen theoretischen Benutzer, der sich nicht mit Roboterarm auskennt schwierig den ihn zu bedienen. Diese Schwierigkeit hat 2 Ursprünge, einmal ist unser Roboterarm nicht idiotensicher, zwar sind manche Servos so eingeschränkt, dass sie den Roboterarm nicht zerstören können, aber es gibt immer noch Wege die zur Beschädigung des Arms beitragen.
+2. Der Roboterarm wird so gesteuert, dass 2 Joysticks jeweils 2 Servos steuern. Dadurch ist es zwar möglich den Arm ohne Einschränkungen zu bedienen, aber die Bedienung ist nicht intuitiv, das führt dazu das die Bedienung für einen Benutzer vor allem anfangs schwierig ist.
