@@ -47,7 +47,8 @@
 <summary> <h1>DEZEMBER</summary> 
 
 * [07.12.2026](#stunde-vom-07122026)
-* [07.12.2026](#stunde-vom-07122026)
+* [14.12.2026](#stunde-vom-14122026)
+* [15.12.2026](#stunde-vom-15122026)
 </details>
 
 # Stunde vom 24.08.2026
